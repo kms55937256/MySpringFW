@@ -21,12 +21,44 @@
   </properties>
 
   <dependencies>
-   		<!-- http://mvnrepository.com/artifact/org.springframework/spring-context -->
+    	<!-- http://mvnrepository.com/artifact/org.springframework/spring-context -->
 		<dependency>
 			<groupId>org.springframework</groupId>
 			<artifactId>spring-context</artifactId>
 			<version>${spring.version}</version>
 		</dependency>
+		
+		<!-- https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api -->
+		<dependency>
+			<groupId>org.junit.jupiter</groupId>
+			<artifactId>junit-jupiter-api</artifactId>
+			<version>5.9.3</version>
+			<scope>test</scope>
+		</dependency>
+		
+		<!-- https://mvnrepository.com/artifact/org.springframework/spring-test -->
+		<dependency>
+			<groupId>org.springframework</groupId>
+			<artifactId>spring-test</artifactId>
+			<version>${spring.version}</version>
+		</dependency>
+		
+		<dependency>
+		      <groupId>org.junit.jupiter</groupId>
+		      <artifactId>junit-jupiter-engine</artifactId>
+		      <version>5.9.3</version>
+		      <scope>test</scope>
+		    </dependency>
+		
+		    <!-- (선택) 파라미터라이즈드 테스트 쓰면 유용 -->
+		    <dependency>
+		      <groupId>org.junit.jupiter</groupId>
+		      <artifactId>junit-jupiter-params</artifactId>
+		      <version>5.9.3</version>
+		      <scope>test</scope>
+    </dependency>
+		
+		
   </dependencies>
 
   <build>
